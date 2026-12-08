@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Цены материи · SD Matter</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;background:#16121f;color:#e6e0f0;font:15px/1.5 system-ui,Segoe UI,sans-serif}
+main{max-width:920px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:26px;margin:0 0 4px;color:#f0c87a}
+h2{font-size:17px;margin:28px 0 8px;color:#f0c87a}
+p,li{color:#cfc6de}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.k div{background:#211a2e;border:1px solid #3a2f4d;border-radius:6px;padding:10px 12px}
+.k b{display:block;font-size:20px;color:#fff}
+.k span{color:#a99cc0;font-size:13px}
+input{width:100%;box-sizing:border-box;padding:9px 12px;margin:10px 0 6px;background:#211a2e;color:#fff;border:1px solid #4a3d61;border-radius:6px;font-size:15px}
+table{width:100%;border-collapse:collapse}
+td,th{padding:5px 8px;text-align:right;border-bottom:1px solid #2a2238;white-space:nowrap}
+td:first-child,th:first-child{text-align:left;white-space:normal}
+thead th{color:#a99cc0;font-weight:600;font-size:13px;position:sticky;top:0;background:#16121f}
+tr.g th{text-align:left;color:#b58cff;padding-top:18px;font-size:14px}
+td:nth-child(2){color:#d6b6ff;font-weight:600}
+td:nth-child(3){color:#6cc7f0}
+small{color:#a99cc0}
+</style></head><body><main>
+<p style="margin:0 0 18px"><a href="pack.html#matter" style="color:#cea05a;text-decoration:none">← SD Matter на странице сборки</a></p>
+<h1>Цены материи</h1>
+<p>SD Matter, сборка «СД Create 2.0.7». Сколько жидкой материи уходит на одну копию предмета в репликаторе.</p>
+
+<h2>Сколько стоит материя</h2>
+<div class="k">
+<div><b>100 mB</b><span>один цикл генератора: 20 000 маны, 3 Ordo и 3 Praecantatio, 4 с при 256 об/мин</span></div>
+<div><b>1 mB</b><span>200 маны, 0,03 Ordo и 0,03 Praecantatio</span></div>
+<div><b>5 000 mB</b><span>столько даёт полный бассейн маны (1 000 000)</span></div>
+<div><b>5 mB/с</b><span>скорость печати репликатора при 256 об/мин</span></div>
+</div>
+<p>Пример: звезда Незера стоит 800 mB. Это 8 циклов генератора: 160 000 маны (16 % бассейна), 24 Ordo и 24 Praecantatio. На 256 об/мин генератор сварит это за 32 секунды, а репликатор напечатает за 2 мин 40 с. Сканировать её нужно дважды.</p>
+<p>В игре: у каждого предмета из списка в подсказке есть строка «Репликация: N mB материи». Весь список с маной и аспектами есть в JEI во вкладке «Репликация материи»: наведи на репликатор или сканер и нажми U.</p>
+
+<h2>Все предметы</h2>
+<input id="q" placeholder="Поиск по названию" autocomplete="off">
+<table><thead><tr><th>Предмет</th><th>Материя</th><th>Мана</th><th>Ordo</th><th>Praec.</th><th>Печать</th></tr></thead>
+<tbody id="t">
+<tr class="g"><th colspan="6">Повседневное</th></tr>
+<tr><td>Медный слиток</td><td>1 mB</td><td>200</td><td>0,03</td><td>0,03</td><td>0,2 с</td></tr>
+<tr><td>Железный слиток</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Золотой слиток</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Редстоун</td><td>1 mB</td><td>200</td><td>0,03</td><td>0,03</td><td>0,2 с</td></tr>
+<tr><td>Лазурит</td><td>1 mB</td><td>200</td><td>0,03</td><td>0,03</td><td>0,2 с</td></tr>
+<tr><td>Кварц Незера</td><td>1 mB</td><td>200</td><td>0,03</td><td>0,03</td><td>0,2 с</td></tr>
+<tr><td>Осколок аметиста</td><td>1 mB</td><td>200</td><td>0,03</td><td>0,03</td><td>0,2 с</td></tr>
+<tr><td>Светокаменная пыль</td><td>2 mB</td><td>400</td><td>0,06</td><td>0,06</td><td>0,4 с</td></tr>
+<tr><td>Обсидиан</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Плачущий обсидиан</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+<tr><td>Сгусток слизи</td><td>2 mB</td><td>400</td><td>0,06</td><td>0,06</td><td>0,4 с</td></tr>
+<tr><td>Сгусток магмы</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Осколок призмарина</td><td>2 mB</td><td>400</td><td>0,06</td><td>0,06</td><td>0,4 с</td></tr>
+<tr><td>Кристаллы призмарина</td><td>2 mB</td><td>400</td><td>0,06</td><td>0,06</td><td>0,4 с</td></tr>
+<tr><td>Жемчуг Края</td><td>6 mB</td><td>1 200</td><td>0,18</td><td>0,18</td><td>1,2 с</td></tr>
+<tr><td>Огненный стержень</td><td>15 mB</td><td>3 000</td><td>0,45</td><td>0,45</td><td>3 с</td></tr>
+<tr><td>Вихревой стержень</td><td>15 mB</td><td>3 000</td><td>0,45</td><td>0,45</td><td>3 с</td></tr>
+<tr><td>Мембрана фантома</td><td>8 mB</td><td>1 600</td><td>0,24</td><td>0,24</td><td>1,6 с</td></tr>
+<tr><td>Слеза гаста</td><td>10 mB</td><td>2 000</td><td>0,3</td><td>0,3</td><td>2 с</td></tr>
+<tr><td>Кроличья лапка</td><td>6 mB</td><td>1 200</td><td>0,18</td><td>0,18</td><td>1,2 с</td></tr>
+<tr><td>Щиток черепахи</td><td>15 mB</td><td>3 000</td><td>0,45</td><td>0,45</td><td>3 с</td></tr>
+<tr><td>Щиток броненосца</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Драконье дыхание</td><td>15 mB</td><td>3 000</td><td>0,45</td><td>0,45</td><td>3 с</td></tr>
+<tr><td>Бирка</td><td>20 mB</td><td>4 000</td><td>0,6</td><td>0,6</td><td>4 с</td></tr>
+<tr class="g"><th colspan="6">Самоцветы и металлы</th></tr>
+<tr><td>Изумруд</td><td>15 mB</td><td>3 000</td><td>0,45</td><td>0,45</td><td>3 с</td></tr>
+<tr><td>Алмаз</td><td>40 mB</td><td>8 000</td><td>1,2</td><td>1,2</td><td>8 с</td></tr>
+<tr><td>Осколок эха</td><td>40 mB</td><td>8 000</td><td>1,2</td><td>1,2</td><td>8 с</td></tr>
+<tr><td>Незеритовый лом</td><td>100 mB</td><td>20 000</td><td>3</td><td>3</td><td>20 с</td></tr>
+<tr><td>Древние обломки</td><td>100 mB</td><td>20 000</td><td>3</td><td>3</td><td>20 с</td></tr>
+<tr><td>Незеритовый слиток</td><td>420 mB</td><td>84 000</td><td>12,6</td><td>12,6</td><td>1 мин 24 с</td></tr>
+<tr><td>Кузнечный шаблон: незеритовое улучшение</td><td>300 mB</td><td>60 000</td><td>9</td><td>9</td><td>1 мин</td></tr>
+<tr class="g"><th colspan="6">Сокровища и трофеи</th></tr>
+<tr><td>Раковина наутилуса</td><td>30 mB</td><td>6 000</td><td>0,9</td><td>0,9</td><td>6 с</td></tr>
+<tr><td>Губка</td><td>30 mB</td><td>6 000</td><td>0,9</td><td>0,9</td><td>6 с</td></tr>
+<tr><td>Панцирь шалкера</td><td>60 mB</td><td>12 000</td><td>1,8</td><td>1,8</td><td>12 с</td></tr>
+<tr><td>Череп скелета-иссушителя</td><td>250 mB</td><td>50 000</td><td>7,5</td><td>7,5</td><td>50 с</td></tr>
+<tr><td>Тотем бессмертия</td><td>150 mB</td><td>30 000</td><td>4,5</td><td>4,5</td><td>30 с</td></tr>
+<tr><td>Трезубец</td><td>600 mB</td><td>120 000</td><td>18</td><td>18</td><td>2 мин</td></tr>
+<tr><td>Сердце моря</td><td>400 mB</td><td>80 000</td><td>12</td><td>12</td><td>1 мин 20 с</td></tr>
+<tr><td>Тяжёлое ядро</td><td>400 mB</td><td>80 000</td><td>12</td><td>12</td><td>1 мин 20 с</td></tr>
+<tr><td>Яйцо нюхача</td><td>200 mB</td><td>40 000</td><td>6</td><td>6</td><td>40 с</td></tr>
+<tr><td>Голова дракона</td><td>300 mB</td><td>60 000</td><td>9</td><td>9</td><td>1 мин</td></tr>
+<tr><td>Зачарованное золотое яблоко <small>(2 образца)</small></td><td>600 mB</td><td>120 000</td><td>18</td><td>18</td><td>2 мин</td></tr>
+<tr><td>Звезда Незера <small>(2 образца)</small></td><td>800 mB</td><td>160 000</td><td>24</td><td>24</td><td>2 мин 40 с</td></tr>
+<tr><td>Элитры <small>(2 образца)</small></td><td>1 200 mB</td><td>240 000</td><td>36</td><td>36</td><td>4 мин</td></tr>
+<tr class="g"><th colspan="6">Блоки (ровно 9 или 4 предмета)</th></tr>
+<tr><td>Железный блок</td><td>27 mB</td><td>5 400</td><td>0,81</td><td>0,81</td><td>5,4 с</td></tr>
+<tr><td>Золотой блок</td><td>36 mB</td><td>7 200</td><td>1,1</td><td>1,1</td><td>7,2 с</td></tr>
+<tr><td>Медный блок</td><td>9 mB</td><td>1 800</td><td>0,27</td><td>0,27</td><td>1,8 с</td></tr>
+<tr><td>Блок редстоуна</td><td>9 mB</td><td>1 800</td><td>0,27</td><td>0,27</td><td>1,8 с</td></tr>
+<tr><td>Лазуритовый блок</td><td>9 mB</td><td>1 800</td><td>0,27</td><td>0,27</td><td>1,8 с</td></tr>
+<tr><td>Кварцевый блок</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Аметистовый блок</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Светокамень</td><td>8 mB</td><td>1 600</td><td>0,24</td><td>0,24</td><td>1,6 с</td></tr>
+<tr><td>Изумрудный блок</td><td>135 mB</td><td>27 000</td><td>4</td><td>4</td><td>27 с</td></tr>
+<tr><td>Алмазный блок</td><td>360 mB</td><td>72 000</td><td>10,8</td><td>10,8</td><td>1 мин 12 с</td></tr>
+<tr><td>Незеритовый блок</td><td>3 780 mB</td><td>756 000</td><td>113,4</td><td>113,4</td><td>12 мин 36 с</td></tr>
+<tr class="g"><th colspan="6">Create</th></tr>
+<tr><td>Цинковый слиток</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Латунный слиток</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Андезитовый сплав</td><td>1 mB</td><td>200</td><td>0,03</td><td>0,03</td><td>0,2 с</td></tr>
+<tr><td>Розовый кварц</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Полированный розовый кварц</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Обсидиановый порошок</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Прочный лист</td><td>6 mB</td><td>1 200</td><td>0,18</td><td>0,18</td><td>1,2 с</td></tr>
+<tr><td>Электронная лампа</td><td>6 mB</td><td>1 200</td><td>0,18</td><td>0,18</td><td>1,2 с</td></tr>
+<tr><td>Механизм точности</td><td>15 mB</td><td>3 000</td><td>0,45</td><td>0,45</td><td>3 с</td></tr>
+<tr class="g"><th colspan="6">Ботания</th></tr>
+<tr><td>Манастальной слиток</td><td>20 mB</td><td>4 000</td><td>0,6</td><td>0,6</td><td>4 с</td></tr>
+<tr><td>Манажемчуг</td><td>40 mB</td><td>8 000</td><td>1,2</td><td>1,2</td><td>8 с</td></tr>
+<tr><td>Манаалмаз</td><td>100 mB</td><td>20 000</td><td>3</td><td>3</td><td>20 с</td></tr>
+<tr><td>Элементиевый слиток</td><td>50 mB</td><td>10 000</td><td>1,5</td><td>1,5</td><td>10 с</td></tr>
+<tr><td>Пыльца феи</td><td>45 mB</td><td>9 000</td><td>1,3</td><td>1,3</td><td>9 с</td></tr>
+<tr><td>Драконий камень</td><td>110 mB</td><td>22 000</td><td>3,3</td><td>3,3</td><td>22 с</td></tr>
+<tr><td>Террастальной слиток</td><td>2 700 mB</td><td>540 000</td><td>81</td><td>81</td><td>9 мин</td></tr>
+<tr><td>Дух Гайи</td><td>500 mB</td><td>100 000</td><td>15</td><td>15</td><td>1 мин 40 с</td></tr>
+<tr class="g"><th colspan="6">Тауматургия</th></tr>
+<tr><td>Ртуть</td><td>4 mB</td><td>800</td><td>0,12</td><td>0,12</td><td>0,8 с</td></tr>
+<tr><td>Янтарь</td><td>3 mB</td><td>600</td><td>0,09</td><td>0,09</td><td>0,6 с</td></tr>
+<tr><td>Слиток металла пустоты</td><td>150 mB</td><td>30 000</td><td>4,5</td><td>4,5</td><td>30 с</td></tr>
+<tr><td>Таумиевый слиток</td><td>10 mB</td><td>2 000</td><td>0,3</td><td>0,3</td><td>2 с</td></tr>
+<tr><td>Кристалл вис Аэр</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+<tr><td>Кристалл вис Аква</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+<tr><td>Кристалл вис Игнис</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+<tr><td>Кристалл вис Терра</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+<tr><td>Кристалл вис Ордо</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+<tr><td>Кристалл вис Энтропии</td><td>5 mB</td><td>1 000</td><td>0,15</td><td>0,15</td><td>1 с</td></tr>
+</tbody></table>
+<p><small>Всё, чего нет в списке, воссоздать нельзя.</small></p>
+</main>
+<script>
+const q=document.getElementById('q'),rs=[...document.querySelectorAll('#t tr')];
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let g=null,any=false;
+for(const r of rs){if(r.classList.contains('g')){if(g)g.hidden=!any;g=r;any=false;continue}
+const ok=!v||r.cells[0].textContent.toLowerCase().includes(v);r.hidden=!ok;if(ok)any=true}if(g)g.hidden=!any});
+</script></body></html>
